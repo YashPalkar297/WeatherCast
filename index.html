@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherCast | Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">WeatherCast</div>
+        <p>Weather Dashboard</p>
+    </header>
+
+
+    <main>
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <h1>Weather at your fingertips</h1>
+
+            <p>
+                Discover current weather and forecast for any city!
+            </p>
+
+            <form id="weather-form">
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city name..."
+                    aria-label="Enter city name"
+                    autocomplete="off"
+                >
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+            <p id="status" role="status" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- WEATHER DASHBOARD -->
+        <div class="weather-dashboard">
+
+
+            <!-- CURRENT WEATHER SECTION -->
+            <section class="current-weather">
+
+                <h2>Current Weather</h2>
+
+                <div class="weather-card" id="current-weather">
+
+                    <div class="weather-icon" id="weather-icon">
+                        <span>--</span>
+                    </div>
+
+                    <div class="weather-info">
+
+                        <h3 id="city-name">
+                            City Name
+                        </h3>
+
+                        <p id="weather-condition">
+                            Weather Condition
+                        </p>
+
+                    </div>
+
+                    <div class="temperature">
+
+                        <span id="temperature">
+                            --°C
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FIVE-DAY FORECAST SECTION -->
+            <section class="forecast-section">
+
+                <h2>5-Day Forecast</h2>
+
+                <div
+                    class="forecast-container"
+                    id="forecast-container"
+                >
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            WeatherCast | Live Weather Dashboard
+        </p>
+
+        <p>
+            Weather data provided by Open-Meteo
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>
