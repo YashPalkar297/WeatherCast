@@ -52,38 +52,6 @@ WeatherCast/
     └── weather-bg.png
 ```
 
-## 🚀 How to Run Locally
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder in VS Code.
-
-3. Open `index.html` using Live Server.
-
-4. Enter a city name in the search bar.
-
-5. View the current weather and five-day forecast.
-
-## 📱 Responsive Design
-
-WeatherCast is designed to adapt to different screen sizes:
-
-- Desktop: Side-by-side weather dashboard.
-- Tablet: Stacked dashboard sections with a two-column forecast.
-- Mobile: Stacked sections with a single-column forecast.
-
-## 📸 Project Preview
-
-Add a screenshot of your completed WeatherCast dashboard here.
-
-<!-- Replace the placeholder below with your screenshot path -->
-
-![WeatherCast Dashboard](images/weathercast-preview.png)
-
 ## 👨‍💻 Developer
 
 **Yash Palkar**
